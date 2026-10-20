@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
+<title>Seed Desk fictional board illustration</title>
+<desc>An authored design sketch, not an application screenshot. Twelve packets minus three reservations leaves nine available.</desc>
+<rect width="800" height="440" fill="#f4eedf"/>
+<rect x="24" y="24" width="752" height="392" fill="#fffcf4" stroke="#24251f"/>
+<text x="52" y="70" fill="#b93024" font-family="Consolas,monospace" font-size="18">ILLUSTRATION / NOT A RUNNING APP</text>
+<text x="52" y="135" fill="#24251f" font-family="Georgia,serif" font-size="48">Seed Desk</text>
+<line x1="52" y1="165" x2="748" y2="165" stroke="#c7bfad"/>
+<text x="52" y="218" fill="#24251f" font-family="Georgia,serif" font-size="28">Basil packets</text>
+<text x="52" y="267" fill="#24251f" font-family="Consolas,monospace" font-size="20">12 in stock - 3 reserved</text>
+<text x="52" y="350" fill="#b93024" font-family="Georgia,serif" font-size="56">9 available</text>
+<text x="52" y="390" fill="#24251f" font-family="Consolas,monospace" font-size="16">FICTIONAL DEMONSTRATION DATA</text>
+</svg>
