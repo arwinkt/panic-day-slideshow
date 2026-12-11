@@ -1,5 +1,12 @@
 # Panic Day Slideshow
 
+## Fictional demo
+
+This screenshot shows the deck generated from the fictional example in this repository.
+
+![Generated slide from the fictional example](docs/fictional-demo.png)
+
+
 **Give your AI this repo. Prepare the presentation together.**
 
 Your presentation is soon. Your evidence is scattered across files. Panic Day is a short AI-guided working session that brings the required material into one clean slideshow and matching spoken script, fitted to your actual time limit.
